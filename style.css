@@ -60,3 +60,48 @@ li a {
 hr {
     margin: 52px;
 }
+
+.bagContain {
+    display: flex;
+    max-width: 1336px;
+    gap: 32px;
+    margin: 52px;
+    text-align: center;
+}
+
+.bagContain img {
+    width: 424px;
+    height: 524px;
+}
+
+.bagContain p {
+    color: #5F6980;
+    margin: 16px;
+}
+
+.bagContain h4 {
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.time {
+    display: flex;
+    margin: 52px;
+    background-color: #F9FAFB;
+}
+
+.time div:nth-child(2) {
+    padding: 144px 82px;
+}
+
+.time h1 {
+    font-size: 54px;
+    font-weight: 600;
+    padding: 8px 0px;
+}
+
+.time button {
+    padding: 10px 24px;
+    background-color: #282828;
+    color: white;
+}
